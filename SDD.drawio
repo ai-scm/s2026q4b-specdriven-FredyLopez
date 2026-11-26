@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="2">
+  <diagram id="sdd-page" name="1 - Spec-Driven Development">
+    <mxGraphModel dx="1395" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#17365D;" value="MAPA MENTAL · SPEC-DRIVEN DEVELOPMENT" vertex="1">
+          <mxGeometry height="35" width="600" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#DCEBFA;strokeColor=#3B78A8;strokeWidth=2;fontSize=18;fontStyle=1;" value="SPEC-DRIVEN&#xa;DEVELOPMENT&#xa;&lt;small&gt;La especificación guía a la IA&lt;/small&gt;" vertex="1">
+          <mxGeometry height="110" width="263" x="419" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F3FF;strokeColor=#4A86C5;fontSize=14;" value="1. ¿Qué construir?&#xa;&lt;small&gt;Problema · objetivos · requisitos&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F3FF;strokeColor=#4A86C5;fontSize=14;" value="2. Especificar&#xa;&lt;small&gt;Reglas · restricciones · criterios de aceptación&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="70" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="d" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F3FF;strokeColor=#4A86C5;fontSize=14;" value="3. Plan técnico&#xa;&lt;small&gt;Arquitectura · componentes · tecnologías&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="70" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="e" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#4D9A61;fontSize=14;" value="4. Implementar con IA&#xa;&lt;small&gt;Agentes generan y modifican código con contexto&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="810" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="f" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#4D9A61;fontSize=14;" value="5. Validar&#xa;&lt;small&gt;Pruebas · revisión · cumplimiento de requisitos&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="810" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="g" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#4D9A61;fontSize=14;" value="6. Iterar&#xa;&lt;small&gt;Ajustar especificación, plan y código&lt;/small&gt;" vertex="1">
+          <mxGeometry height="65" width="220" x="810" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="h" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#C99A2E;fontSize=14;" value="Conceptos clave&#xa;&lt;small&gt;Fuente de verdad · contexto · AI-assisted development · pruebas · trazabilidad&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="340" x="380" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="i" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAFE;strokeColor=#8B69B1;fontSize=14;" value="Contraste con Vibe Coding&#xa;&lt;small&gt;De instrucciones improvisadas a trabajo guiado por especificaciones explícitas&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="340" x="380" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="a" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4A86C5;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="b" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4A86C5;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="d" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4A86C5;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="e" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4D9A61;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="f" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4D9A61;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="g" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4D9A61;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="h" style="curved=1;endArrow=none;startArrow=none;strokeColor=#C99A2E;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="i" style="curved=1;endArrow=none;startArrow=none;strokeColor=#8B69B1;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="scrum-page" name="2 - IA y Scrum">
+    <mxGraphModel dx="1395" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#17365D;" value="MAPA MENTAL · LA IA HA MATADO SCRUM" vertex="1">
+          <mxGeometry height="35" width="600" x="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FCE8D5;strokeColor=#C47A35;strokeWidth=2;fontSize=18;fontStyle=1;" value="IA + DESARROLLO&#xa;DE SOFTWARE&#xa;&lt;small&gt;Repensar cómo trabajamos&lt;/small&gt;" vertex="1">
+          <mxGeometry height="110" width="252" x="424" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F3FF;strokeColor=#4A86C5;fontSize=14;" value="Antes: Scrum tradicional&#xa;&lt;small&gt;Trabajo humano · Sprints · Daily · roles · historias&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="60" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#4D9A61;fontSize=14;" value="Impacto de la IA&#xa;&lt;small&gt;Genera código, documentación y pruebas; acelera tareas&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="60" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDECEC;strokeColor=#C75B5B;fontSize=14;" value="Qué se cuestiona&#xa;&lt;small&gt;Duración fija de Sprints · reuniones · roles · historias genéricas&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="60" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#C99A2E;fontSize=14;" value="Discovery&#xa;&lt;small&gt;Entender usuarios · problema · oportunidad · qué construir&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="800" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#C99A2E;fontSize=14;" value="Delivery&#xa;&lt;small&gt;Implementar · probar · integrar · entregar valor&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="800" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAFE;strokeColor=#8B69B1;fontSize=14;" value="Nuevo papel humano&#xa;&lt;small&gt;Definir objetivos · decidir · dar contexto · supervisar IA&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="240" x="800" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EAF6EC;strokeColor=#4D9A61;fontSize=14;" value="Calidad y control&#xa;&lt;small&gt;Criterios claros · pruebas · revisión · validación del resultado&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="340" x="380" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE8D5;strokeColor=#C47A35;fontSize=14;" value="Idea central&#xa;&lt;small&gt;No se trata de eliminar Scrum: se trata de adaptar prácticas y organización a equipos potenciados por IA&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="340" x="380" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="f0" edge="1" parent="1" source="a2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4A86C5;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" edge="1" parent="1" source="b2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4D9A61;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2" edge="1" parent="1" source="d2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#C75B5B;strokeWidth=2;html=1;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" edge="1" parent="1" source="e2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#C99A2E;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" edge="1" parent="1" source="f2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#C99A2E;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="g2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#8B69B1;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" edge="1" parent="1" source="h2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#4D9A61;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" edge="1" parent="1" source="i2" style="curved=1;endArrow=none;startArrow=none;strokeColor=#C47A35;strokeWidth=2;html=1;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
